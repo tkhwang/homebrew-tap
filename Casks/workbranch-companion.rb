@@ -1,6 +1,6 @@
 cask "workbranch-companion" do
-  version "2.43.0"
-  sha256 "a2783fd615a22371d6eb0abc88b6aa26a263515c1db3310c4c6e3ba272894c04"
+  version "2.44.0"
+  sha256 "de66cf22196d1f605b90c0bba5647c18a236d7c38dd2f77ed360fa29b0a1daa4"
 
   url "https://github.com/tkhwang/workbranch/releases/download/workbranch-companion-v#{version}/WorkbranchCompanion-#{version}.zip"
   name "Workbranch Companion"
