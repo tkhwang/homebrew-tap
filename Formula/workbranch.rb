@@ -1,8 +1,8 @@
 class Workbranch < Formula
   desc "Simplify branch operations for Git worktree-based development"
   homepage "https://github.com/tkhwang/workbranch"
-  url "https://github.com/tkhwang/workbranch/archive/refs/tags/v2.44.0.tar.gz"
-  sha256 "e88a3982e24fc026bf7cccaab38abd8708b70a360175d621fc5bf2d3c46ad32a"
+  url "https://github.com/tkhwang/workbranch/archive/refs/tags/v2.45.0.tar.gz"
+  sha256 "d2468ade131c0f72cc966638fb45a533bc82648e87156abacfd045190d4f364a"
   license "MIT"
 
   depends_on "rust" => :build
