@@ -1,9 +1,9 @@
 cask "tasteful-intent" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.18.0"
-  sha256 arm:   "228c49508120acf4adff0cee2eb940305cd2efc13564efc08dac61c9ba77d496",
-         intel: "ec5763d65b9f050624963e9f7b8c4ad909926f0b06d9655a08dc33d8f9597925"
+  version "1.18.1"
+  sha256 arm:   "dda0b129cd16cdb04e8e6ca6f6859b06392b4d5222e2f2b37c1e2f363b107677",
+         intel: "fbf87301087b568bccae3406c6674f035047722879964fb21e616c138b9a44d0"
 
   url "https://github.com/tkhwang/tasteful-intent/releases/download/v#{version}/TastefulIntent_#{version}_#{arch}.dmg"
   name "Tasteful Intent"
