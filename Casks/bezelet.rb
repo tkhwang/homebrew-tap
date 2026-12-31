@@ -1,6 +1,6 @@
 cask "bezelet" do
-  version "0.1.0"
-  sha256 "136be30860e8029bad62eb31e0fcae4f11ee292f2796d20b7466e8e766471f4d"
+  version "0.2.0"
+  sha256 "384fbf4eda20632fc9c5751ea1c6cd94e209fa44fbc3e9980e908634ffffb26e"
 
   url "https://github.com/tkhwang/bezelet/releases/download/v#{version}/Bezelet-#{version}.zip"
   name "Bezelet"
